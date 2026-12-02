@@ -1,0 +1,18 @@
+{
+  "name": "Traffic Monitor – VT3",
+  "short_name": "Traffic VT3",
+  "description": "Fintraffic-kameroiden ja LAM-mittausten seuranta",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1723",
+  "theme_color": "#102235",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
